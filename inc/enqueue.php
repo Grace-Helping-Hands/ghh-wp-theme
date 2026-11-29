@@ -44,6 +44,7 @@ function ghh_enqueue_assets() {
 	// 2. Components + utilities used by page content (editors apply these classes to blocks).
 	ghh_enqueue_style( 'backgrounds', 'assets/css/components/backgrounds.css', array( 'ghh-typography' ) );
 	ghh_enqueue_style( 'buttons', 'assets/css/components/buttons.css', array( 'ghh-variables' ) );
+	ghh_enqueue_style( 'links', 'assets/css/components/links.css', array( 'ghh-variables' ) );
 	ghh_enqueue_style( 'cta', 'assets/css/components/cta.css', array( 'ghh-buttons' ) );
 	ghh_enqueue_style( 'spacings', 'assets/css/components/spacing.css', array( 'ghh-variables' ) );
 	ghh_enqueue_style( 'forms', 'assets/css/components/forms.css', array( 'ghh-variables' ) );

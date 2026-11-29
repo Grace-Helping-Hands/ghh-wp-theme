@@ -83,6 +83,7 @@ function ghh_editor_style_files() {
 		'assets/css/base/typography.css',
 		'assets/css/components/backgrounds.css',
 		'assets/css/components/buttons.css',
+		'assets/css/components/links.css',
 		'assets/css/components/cta.css',
 		'assets/css/components/spacing.css',
 		'assets/css/utilities/helpers.css',
