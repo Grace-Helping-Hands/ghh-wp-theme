@@ -1,3 +1,12 @@
+<?php
+/**
+ * Site header (opens <html>, <head>, <body>).
+ *
+ * @package ghh
+ */
+
+defined( 'ABSPATH' ) || exit;
+?>
 <!doctype html>
 <html <?php language_attributes(); ?>>
 <head>
@@ -8,7 +17,7 @@
 <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
+<?php wp_body_open(); ?>
 <header id="site-header" class="container">
-    <?php //get_template_part( 'template-parts/header/branding' ); ?>
-    <?php get_template_part( 'template-parts/header/navigation' ); ?>
+	<?php get_template_part( 'template-parts/header/navigation' ); ?>
 </header>

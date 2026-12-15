@@ -4,7 +4,7 @@ Theme URI:
 Author: GraceHelpingHands
 Author URI: 
 Description: GHH WordPress Theme
-Version: 1.0.0
+Version: 1.1.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: ghh
@@ -14,6 +14,6 @@ Text Domain: ghh
 body {
 	font-family: var(--font-sans), -apple-system, "Segoe UI", Roboto,
 		"Helvetica Neue", Arial;
-	color: #222;
+	color: var(--text-color-body);
 	-webkit-font-smoothing: antialiased;
 }

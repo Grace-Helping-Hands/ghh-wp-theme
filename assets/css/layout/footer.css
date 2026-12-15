@@ -1,6 +1,6 @@
-/* footer.css placeholder */
+/* footer.css — site footer (footer.php) */
 .site-footer {
-	background: var(--color-bg-dark-2);
+	background: var(--berry-900);
 }
 
 .col-heading {
