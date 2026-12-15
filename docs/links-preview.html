@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GHH Link Styles</title>
+<link rel="stylesheet" href="../assets/css/base/variables.css">
+<link rel="stylesheet" href="../assets/css/components/links.css">
+<style>
+/* Reference sheet: the site's own light look, on purpose single-theme. */
+:root { color-scheme: light; --sheet-bg: #FFFFFF; --sheet-ink: #30212B; --sheet-muted: #6B6268; --sheet-rule: #E7DFE4; --sheet-code: #F8EFF4; --sheet-band: #40152C; }
+* { box-sizing: border-box; }
+body { background: var(--sheet-bg); color: var(--sheet-ink); font-family: "Sofia Sans", "Segoe UI", system-ui, sans-serif; font-size: 16px; line-height: 1.5; }
+.sheet { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 72px; display: grid; gap: 48px; }
+h1 { margin: 0 0 8px; font-size: 2rem; font-weight: 600; color: #40152C; }
+h2 { margin: 0 0 4px; font-size: 1.25rem; font-weight: 600; color: #40152C; }
+.lede, .sub { margin: 0; color: var(--sheet-muted); max-width: 64ch; }
+section { display: grid; gap: 20px; padding-top: 24px; border-top: 1px solid var(--sheet-rule); }
+.howto { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.howto ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.howto h3 { margin: 0 0 8px; font-size: 1rem; font-weight: 600; }
+pre { margin: 0; padding: 12px 14px; background: var(--sheet-code); border-radius: 3px; overflow-x: auto; font-size: 0.875rem; }
+code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.875rem; }
+.grid { display: grid; gap: 28px 24px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); align-items: start; }
+.item { display: grid; gap: 10px; justify-items: start; min-width: 0; }
+.item .wp-block-buttons { width: 100%; }
+.code { display: inline-flex; gap: 8px; align-items: center; max-width: 100%; padding: 4px 8px; border: 1px solid var(--sheet-rule); border-radius: 3px; background: var(--sheet-code); color: var(--sheet-ink); cursor: pointer; text-align: left; }
+.code code { overflow-wrap: anywhere; }
+.code:hover { border-color: #A32D6B; }
+.code:focus-visible { outline: 2px solid #40152C; outline-offset: 2px; }
+.copied { font-size: 0.75rem; color: #286E60; }
+.note { margin: 0; font-size: 0.875rem; color: var(--sheet-muted); }
+.band { background: var(--sheet-band); padding: 24px; border-radius: 3px; }
+.band .code { background: #FFFFFF; }
+.band .note { color: #F8EFF4; }
+.wide .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+table { border-collapse: collapse; width: 100%; font-size: 0.9375rem; }
+th, td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--sheet-rule); vertical-align: top; }
+th { font-weight: 600; color: #40152C; }
+.table-wrap { overflow-x: auto; }
+td code { white-space: nowrap; display: inline-block; margin: 0 6px 4px 0; }
+.sheet > *, .howto > div, section > * { min-width: 0; }
+/* Stand-in for the Font Awesome plugin's own CSS, which the site loads. */
+.svg-inline--fa { display: inline-block; height: 1em; overflow: visible; vertical-align: -0.125em; box-sizing: content-box; }
+.matrix { display: grid; gap: 0; }
+.matrix .row { display: grid; grid-template-columns: 140px repeat(3, minmax(0, 1fr)); gap: 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--sheet-rule); }
+.matrix .head { font-size: 0.8125rem; color: var(--sheet-muted); padding-top: 0; }
+.matrix .label { font-size: 0.875rem; color: var(--sheet-muted); }
+.cell { display: grid; gap: 8px; justify-items: start; min-width: 0; }
+.prose { max-width: 62ch; display: grid; gap: 12px; font-size: 1.0625rem; line-height: 1.6; color: #30212B; }
+.prose p { margin: 0; }
+.sizes { display: grid; gap: 14px; }
+@media (max-width: 720px) {
+  .matrix .row { grid-template-columns: 1fr; gap: 10px; }
+  .matrix .head { display: none; }
+  .matrix .label { font-weight: 600; color: var(--sheet-ink); }
+}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <h1>Link styles</h1>
+    <p class="lede">Open this file in a browser from the repo: it loads the theme's real CSS from assets/css. Hover a link to see it, Tab to see keyboard focus, and click a class name to copy it.</p>
+  </header>
+
+  <section aria-labelledby="h-prose"><div><h2 id="h-prose">Links in running text</h2><p class="sub">No class needed. Links in paragraphs and lists of posts, pages and the home page are berry and underlined. Hover darkens them at once, with no motion.</p></div>
+  <div class="entry-content prose">
+    <p>Every week our volunteers work with <a href="#">partner shelters across the region</a> to connect people experiencing homelessness with <a href="#">meals, showers and a safe place to sleep tonight, wherever they are in the county</a>. Long links wrap onto the next line like the rest of the text.</p>
+    <ul class="wp-block-list"><li>Read the <a href="#">volunteer guide</a> before your first shift.</li><li>Questions? <a href="#">Contact the team</a>.</li></ul>
+  </div>
+  </section>
+
+  <section aria-labelledby="h-how">
+    <h2 id="h-how">Links that act as a button</h2>
+    <p class="sub">For a link that stands on its own, like "Keep reading" or "See all events". Always underlined. On hover the text and the underline darken with a short fade.</p>
+    <div class="howto">
+      <div>
+        <h3>In the editor</h3>
+        <ol>
+          <li>Select the Paragraph, List or Group that holds the link.</li>
+          <li>In the sidebar, open <strong>Advanced</strong>.</li>
+          <li>In <strong>Additional CSS class(es)</strong>, type the classes, for example <code>link link-secondary</code>.</li>
+          <li>WordPress puts the class on the paragraph, so every link inside it gets the style. Buttons inside are left alone.</li>
+          <li>Icons from the Font Awesome plugin can go before or after the words.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>In theme templates</h3>
+        <pre><code>&lt;a class="link link-primary" href="/about/"&gt;Read our story&lt;/a&gt;
+
+&lt;a class="link link-secondary" href="/events/"&gt;
+  See all events &lt;i class="fa-solid fa-arrow-right" aria-hidden="true"&gt;&lt;/i&gt;
+&lt;/a&gt;</code></pre>
+      </div>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Always</th><th scope="col">Pick one color</th><th scope="col">Icons</th></tr></thead>
+      <tbody><tr><td><code>link</code></td><td><code>link-primary</code> <code>link-secondary</code></td><td>Font Awesome icons, no class needed</td></tr></tbody>
+    </table></div>
+    <div class="grid">
+      <div class="item"><p class="link link-primary" style="margin:0"><a href="#">Read our story</a></p><button type="button" class="code" data-copy="link link-primary" aria-label="Copy link link-primary"><code>link link-primary</code><span class="copied" aria-live="polite"></span></button><p class="note">Berry. Class on the paragraph.</p></div>
+      <div class="item"><p class="link link-secondary" style="margin:0"><a href="#">Find a meal near you</a></p><button type="button" class="code" data-copy="link link-secondary" aria-label="Copy link link-secondary"><code>link link-secondary</code><span class="copied" aria-live="polite"></span></button><p class="note">Green. Class on the paragraph.</p></div>
+      <div class="item"><a class="link link-primary" href="#">Read our story</a><button type="button" class="code" data-copy="link link-primary" aria-label="Copy link link-primary"><code>link link-primary</code><span class="copied" aria-live="polite"></span></button><p class="note">Class on the link itself.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-icons"><div><h2 id="h-icons">With Font Awesome icons</h2><p class="sub">Icons added with the Font Awesome plugin, before or after the words, also inside bold text. The underline stays under the words.</p></div>
+    <div class="grid">
+      <div class="item"><p class="link link-primary" style="margin:0"><a href="#">Keep reading <span class="wp-rich-text-font-awesome-icon wp-font-awesome-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="arrow-right" class="svg-inline--fa fa-arrow-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"></path></svg></span></a></p><button type="button" class="code" data-copy="link link-primary" aria-label="Copy link link-primary"><code>link link-primary</code><span class="copied" aria-live="polite"></span></button><p class="note">Icon after</p></div>
+      <div class="item"><p class="link link-secondary" style="margin:0"><a href="#"><strong><span class="wp-rich-text-font-awesome-icon wp-font-awesome-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="heart" class="svg-inline--fa fa-heart" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"></path></svg></span> Give monthly</strong></a></p><button type="button" class="code" data-copy="link link-secondary" aria-label="Copy link link-secondary"><code>link link-secondary</code><span class="copied" aria-live="polite"></span></button><p class="note">Icon before, in bold</p></div>
+      <div class="item"><a class="link link-primary" href="#"><span class="wp-rich-text-font-awesome-icon wp-font-awesome-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="heart" class="svg-inline--fa fa-heart" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"></path></svg></span> Partner with us <span class="wp-rich-text-font-awesome-icon wp-font-awesome-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="up-right-from-square" class="svg-inline--fa fa-up-right-from-square" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M352 0c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9L370.7 96 201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L416 141.3l41.4 41.4c9.2 9.2 22.9 11.9 34.9 6.9s19.8-16.6 19.8-29.6V32c0-17.7-14.3-32-32-32H352zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"></path></svg></span></a><button type="button" class="code" data-copy="link link-primary" aria-label="Copy link link-primary"><code>link link-primary</code><span class="copied" aria-live="polite"></span></button><p class="note">Both sides, class on the link</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-size"><div><h2 id="h-size">Size comes from the text</h2><p class="sub">The same classes at four font sizes. The line, the gap and the icon grow with the text.</p></div>
+  <div class="sizes"><p class="link link-primary" style="margin:0;font-size:0.875rem"><span style="color:#6B6268;font-size:0.875rem;font-weight:400">14px:</span> <a href="#">See upcoming events <span class="wp-rich-text-font-awesome-icon wp-font-awesome-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="arrow-right" class="svg-inline--fa fa-arrow-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"></path></svg></span></a></p><p class="link link-primary" style="margin:0;font-size:1rem"><span style="color:#6B6268;font-size:0.875rem;font-weight:400">16px:</span> <a href="#">See upcoming events <span class="wp-rich-text-font-awesome-icon wp-font-awesome-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="arrow-right" class="svg-inline--fa fa-arrow-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"></path></svg></span></a></p><p class="link link-primary" style="margin:0;font-size:1.25rem"><span style="color:#6B6268;font-size:0.875rem;font-weight:400">20px:</span> <a href="#">See upcoming events <span class="wp-rich-text-font-awesome-icon wp-font-awesome-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="arrow-right" class="svg-inline--fa fa-arrow-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"></path></svg></span></a></p><p class="link link-primary" style="margin:0;font-size:2rem"><span style="color:#6B6268;font-size:0.875rem;font-weight:400">32px:</span> <a href="#">See upcoming events <span class="wp-rich-text-font-awesome-icon wp-font-awesome-icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="arrow-right" class="svg-inline--fa fa-arrow-right" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M502.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L402.7 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l370.7 0-105.4 105.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"></path></svg></span></a></p></div>
+  </section>
+</main>
+
+<script>
+document.addEventListener("click", function (e) {
+  var link = e.target.closest("a[href='#']");
+  if (link) { e.preventDefault(); return; }
+  var btn = e.target.closest(".code");
+  if (!btn) return;
+  var text = btn.getAttribute("data-copy");
+  var msg = btn.querySelector(".copied");
+  function done(ok) { msg.textContent = ok ? "Copied" : "Select and copy"; setTimeout(function () { msg.textContent = ""; }, 1600); }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+  } else { done(false); }
+});
+</script>
+</body>
+</html>
