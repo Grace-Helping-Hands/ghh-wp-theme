@@ -33,7 +33,7 @@ $ghh_email = ghh_get_option( 'contact_email' );
 			</div>
 
 			<div class="footer-col footer-col--nav">
-				<p class="col-heading"><?php esc_html_e( 'SITE MAP', 'ghh' ); ?></p>
+				<p class="col-heading"><?php esc_html_e( 'QUICK LINKS', 'ghh' ); ?></p>
 				<?php
 				wp_nav_menu(
 					array(
